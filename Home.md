@@ -1,0 +1,1 @@
+Welcome to Quang's blog for Game Design 2 for Fall 2023! :D
